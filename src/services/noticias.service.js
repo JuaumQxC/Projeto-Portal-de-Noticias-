@@ -36,7 +36,7 @@ export async function criar({nome, cidade, status }) {
     throw new ErroDeValidacao('O  deve ter ao menos 3 caracteres.');
   }
 
-  if (typeof status !== 'string' || status != "publicado" && status != "rascunho") {
+  if (typeof status !== 'string' || (status != "publicado" && status != "rascunho")) {
     throw new ErroDeValidacao('Defina o status da sua noticia.');
   }
 

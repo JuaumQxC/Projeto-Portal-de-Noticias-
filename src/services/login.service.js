@@ -22,7 +22,7 @@ export async function login (id, senha){
     sessaoLogin.perfilAtual = usuario.perfil
     sessaoLogin.perfilNome = usuario.nome
     sessaoLogin.privado = usuario.privado
-    console.log(sessaoLogin.privado)
+    // console.log(sessaoLogin.privado)
 
     return true
 }

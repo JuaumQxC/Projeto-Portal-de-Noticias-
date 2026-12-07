@@ -39,7 +39,3 @@ export async function autorCheck(req, res, next) {
     next()
 
 }
-
-export async function autorPrivado(req, res, next){
-
-}
